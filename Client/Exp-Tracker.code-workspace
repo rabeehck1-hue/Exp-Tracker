@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "Client",
+			"path": "."
+		},
+		{
+			"name": "Server",
+			"path": "../Server"
+		}
+	],
+	"settings": {}
+}
